@@ -6,13 +6,13 @@ import AdSlot from '../components/ads/AdSlot';
 import { buildFAQSchema, buildCalculatorSchema, SITE_URL } from '../lib/seo';
 
 const PAGE_TITLE = 'Car Loan Calculator — New & Used Auto Loan Payment Estimator';
-const PAGE_DESC = 'Calculate your monthly car payment, total interest, true cost of ownership, and depreciation for new and used vehicles. Compare loan terms and see the full picture before you buy.';
+const PAGE_DESC = 'Calculate your monthly car payment, total interest, true cost of ownership, and depreciation for new and used vehicles. Compare loan terms, and see whether owning beats rideshare, before you buy.';
 const PAGE_URL = `${SITE_URL}/car-loan-calculator`;
 
 const FAQS = [
   {
     question: 'What is a good interest rate for a car loan?',
-    answer: "Car loan rates vary based on your credit score, loan term, and whether the car is new or used. In 2024, borrowers with excellent credit (750+) can expect rates of 5-7% on new cars and 6-9% on used cars. Average credit (650-699) typically sees rates of 9-13%. Rates above 15% are considered high — if you're in this range, improving your credit score before buying or making a larger down payment can help significantly. Credit unions often offer lower rates than dealerships.",
+    answer: "Car loan rates vary based on your credit score, loan term, and whether the car is new or used. As of late 2026, average rates were about 6.4% for new cars and 11.2% for used cars (Experian), and borrowers with excellent credit (750+) typically pay less than those averages. Rates above 15% are considered high — if you're in this range, improving your credit score before buying or making a larger down payment can help significantly. Credit unions often offer lower rates than dealerships.",
   },
   {
     question: 'Should I buy a new or used car?',
@@ -38,6 +38,10 @@ const FAQS = [
     question: 'What costs should I budget for beyond the car payment?',
     answer: "Your true monthly car cost includes: loan payment, insurance (avg $125-200/month), fuel (avg $150-250/month depending on MPG), maintenance and repairs (avg $80-200/month, higher for used), registration/taxes (varies by state), and parking. Our calculator adds all of these together to show you the real all-in monthly cost, which is often 40-60% higher than the loan payment alone.",
   },
+  {
+    question: 'Is it cheaper to own a car or use rideshare?',
+    answer: "It depends mostly on how often you ride. Owning has big fixed costs (payment, insurance, depreciation, parking) that don't change whether you drive a little or a lot, while rideshare costs scale with each trip. Our Own vs. Rideshare comparison takes the net monthly cost of the vehicle you enter (after resale value) and compares it with your rides per week and average fare, then shows the break-even point. Light drivers in dense cities often come out ahead with rideshare; people who commute daily or live where rides are scarce or pricey usually save by owning. Fares vary by city and time of day, and a rental, transit pass or occasional taxi can beat both.",
+  },
 ];
 
 export default function CarLoanCalculatorPage() {
@@ -46,7 +50,7 @@ export default function CarLoanCalculatorPage() {
       <Head>
         <title>{PAGE_TITLE} | LifeCalc</title>
         <meta name="description" content={PAGE_DESC} />
-        <meta name="keywords" content="car loan calculator, auto loan calculator, new car payment calculator, used car loan calculator, monthly car payment, auto loan interest calculator, car affordability calculator" />
+        <meta name="keywords" content="car loan calculator, auto loan calculator, new car payment calculator, used car loan calculator, monthly car payment, auto loan interest calculator, car affordability calculator, own vs rideshare, rideshare vs owning a car, is it cheaper to own a car or use uber" />
         <meta property="og:title" content={PAGE_TITLE} />
         <meta property="og:description" content={PAGE_DESC} />
         <meta property="og:type" content="website" />
