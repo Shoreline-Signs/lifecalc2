@@ -18,7 +18,7 @@ const FAQS = [
   },
   {
     question: 'Is it better to finance a new or used car?',
-    answer: "New cars typically qualify for lower interest rates — sometimes 0-3% promotional financing — compared to 7-12% for used. However, even with a higher used car rate, the lower purchase price often results in significantly lower total cost. Run both scenarios through our car loan calculator to compare.",
+    answer: "New cars typically qualify for lower interest rates than used cars. In 2026, Experian's average was about 6.4% for new-car loans and about 11.2% for used (Edmunds put new-car loans at about 7.0%), and manufacturers sometimes offer 0-3% promotional financing on new cars. However, even with a higher used car rate, the lower purchase price often results in significantly lower total cost. Run both scenarios through our car loan calculator to compare.",
   },
 ];
 
@@ -41,6 +41,7 @@ export default function Post2() {
           "url": `${SITE_URL}/blog/${SLUG}`,
           "publisher": { "@type": "Organization", "name": "LifeCalc", "url": SITE_URL },
           "datePublished": "2025-04-22",
+    "dateModified": "2026-12-17",
         })}} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFAQSchema(FAQS)) }} />
       </Head>
@@ -58,7 +59,7 @@ export default function Post2() {
           <span className="inline-block bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">Car Loans</span>
           <h1 className="text-3xl sm:text-4xl font-display font-bold text-slate-900 mb-4 leading-tight">{TITLE}</h1>
           <div className="flex items-center gap-4 text-sm text-slate-500">
-            <span>April 22, 2025</span><span>·</span><span>7 min read</span>
+            <span>April 22, 2025 · Updated December 2026</span><span>·</span><span>7 min read</span>
           </div>
         </div>
 
@@ -119,9 +120,9 @@ export default function Post2() {
                   ['Purchase Price', '$35,000'],
                   ['Down Payment (10%)', '$3,500'],
                   ['Loan Amount', '$31,500'],
-                  ['Interest Rate (APR)', '6.9%'],
-                  ['Monthly Payment (60mo)', '$623'],
-                  ['Total Interest', '$5,880'],
+                  ['Interest Rate (APR)', '7.0%'],
+                  ['Monthly Payment (60mo)', '$624'],
+                  ['Total Interest', '$5,924'],
                   ['5-yr Insurance', '$9,000'],
                   ['5-yr Maintenance', '$4,000'],
                   ['5-yr Depreciation', '$19,000'],
@@ -134,7 +135,7 @@ export default function Post2() {
                 ))}
                 <div className="flex justify-between pt-2 border-t-2 border-slate-800">
                   <span className="font-bold text-slate-900">True 5-yr Net Cost</span>
-                  <span className="font-bold text-red-600">~$37,880</span>
+                  <span className="font-bold text-red-600">~$37,920</span>
                 </div>
               </div>
             </div>
@@ -145,9 +146,9 @@ export default function Post2() {
                   ['Purchase Price', '$23,000'],
                   ['Down Payment (10%)', '$2,300'],
                   ['Loan Amount', '$20,700'],
-                  ['Interest Rate (APR)', '8.5%'],
-                  ['Monthly Payment (60mo)', '$423'],
-                  ['Total Interest', '$4,680'],
+                  ['Interest Rate (APR)', '11.2%'],
+                  ['Monthly Payment (60mo)', '$452'],
+                  ['Total Interest', '$6,428'],
                   ['5-yr Insurance', '$7,500'],
                   ['5-yr Maintenance', '$6,000'],
                   ['5-yr Depreciation', '$10,500'],
@@ -160,14 +161,14 @@ export default function Post2() {
                 ))}
                 <div className="flex justify-between pt-2 border-t-2 border-green-700">
                   <span className="font-bold text-slate-900">True 5-yr Net Cost</span>
-                  <span className="font-bold text-green-600">~$28,180</span>
+                  <span className="font-bold text-green-600">~$30,430</span>
                 </div>
               </div>
             </div>
           </div>
           <div className="bg-green-50 border border-green-200 rounded-xl p-4 text-center">
-            <p className="font-bold text-green-800 text-lg">The used car saves approximately $9,700 over 5 years</p>
-            <p className="text-sm text-green-700 mt-1">And $200/month less in monthly payments</p>
+            <p className="font-bold text-green-800 text-lg">The used car saves approximately $7,500 over 5 years</p>
+            <p className="text-sm text-green-700 mt-1">And about $170/month less in monthly payments</p>
           </div>
 
           <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">When New Makes Sense</h2>

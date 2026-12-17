@@ -23,7 +23,7 @@ export default function BlogPost7() {
         <link rel="canonical" href={`${SITE_URL}/blog/${SLUG}`} />
         <meta property="og:title" content={TITLE} />
         <meta property="og:type" content="article" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC, "url": `${SITE_URL}/blog/${SLUG}`, "publisher": { "@type": "Organization", "name": "LifeCalc", "url": SITE_URL }, "datePublished": "2025-05-27" }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": TITLE, "description": DESC, "url": `${SITE_URL}/blog/${SLUG}`, "publisher": { "@type": "Organization", "name": "LifeCalc", "url": SITE_URL }, "datePublished": "2025-05-27", "dateModified": "2026-12-17" }) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFAQSchema(FAQS)) }} />
       </Head>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -35,7 +35,7 @@ export default function BlogPost7() {
         <div className="mb-8">
           <span className="inline-block bg-teal-100 text-teal-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">Recreation</span>
           <h1 className="text-3xl sm:text-4xl font-display font-bold text-slate-900 mb-4 leading-tight">{TITLE}</h1>
-          <div className="flex items-center gap-4 text-sm text-slate-500"><span>May 27, 2025</span><span>·</span><span>8 min read</span></div>
+          <div className="flex items-center gap-4 text-sm text-slate-500"><span>May 27, 2025 · Updated December 2026</span><span>·</span><span>8 min read</span></div>
         </div>
         <div className="bg-teal-50 border border-teal-200 rounded-2xl p-5 mb-8 flex items-center justify-between gap-4">
           <div><p className="font-semibold text-teal-800 text-sm">🚐 Calculate your true RV monthly cost</p><p className="text-xs text-teal-600 mt-0.5">Loan + insurance + storage + maintenance all in one number.</p></div>
@@ -78,10 +78,10 @@ export default function BlogPost7() {
           <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">The 6 Real Costs of RV Ownership</h2>
           <div className="space-y-3">
             {[
-              { icon: '💳', title: 'Loan Payment', detail: 'RV loans run 10-20 years. A $100,000 RV with 15% down at 8.5% APR over 15 years = $842/month. You\'ll pay $151,000 total on a $85,000 loan.' },
+              { icon: '💳', title: 'Loan Payment', detail: 'RV loans run 10-20 years. A $100,000 RV with 15% down at 8.5% APR over 15 years = about $837/month. You\'ll pay roughly $150,700 total on a $85,000 loan.' },
               { icon: '🛡️', title: 'Insurance ($1,000-$5,000+/year)', detail: 'Full-timers need specialty full-time RV insurance. Part-timers can use standard RV policies. Class A policies often run $2,000-$5,000/year with full coverage.' },
               { icon: '🏕️', title: 'Campsite Fees ($2,400-$10,000+/year)', detail: 'State parks: $20-$50/night. Private campgrounds: $40-$80/night. RV resorts: $60-$150/night. At 30 nights/year average: $1,200-$4,500. Full-timers in premium parks: $12,000-$24,000/year.' },
-              { icon: '⛽', title: 'Fuel ($1,500-$8,000+/year)', detail: 'Class A diesel at 8 MPG going 5,000 miles uses 625 gallons at $4.50 = $2,800. Class C at 12 MPG, same distance = $1,875. Travel trailers burn your tow vehicle\'s fuel — budget 30-40% worse MPG while towing.' },
+              { icon: '⛽', title: 'Fuel ($1,500-$8,000+/year)', detail: 'Class A diesel at 8 MPG going 5,000 miles uses 625 gallons. At about $5 a gallon (U.S. diesel has recently averaged above that) that is roughly $3,100. A Class C at 12 MPG over the same distance uses about 420 gallons, or roughly $2,100 at $5. Travel trailers burn your tow vehicle\'s fuel — budget 30-40% worse MPG while towing.' },
               { icon: '🔧', title: 'Maintenance ($1,500-$6,000+/year)', detail: 'RVs are houses on wheels — everything wears out. Roof seals, slide-out maintenance, HVAC service, generator maintenance, tires ($800-$2,500 per set for Class A), and endless small repairs.' },
               { icon: '🏠', title: 'Storage ($600-$3,600/year)', detail: 'If you can\'t park at home, covered storage runs $100-$300/month. Outdoor storage: $50-$150/month. Some neighborhoods and HOAs prohibit RV parking.' },
             ].map((item, i) => (

@@ -42,6 +42,7 @@ export default function Post1() {
           "url": `${SITE_URL}/blog/${SLUG}`,
           "publisher": { "@type": "Organization", "name": "LifeCalc", "url": SITE_URL },
           "datePublished": "2025-04-15",
+    "dateModified": "2026-12-17",
         })}} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFAQSchema(FAQS)) }} />
       </Head>
@@ -61,7 +62,7 @@ export default function Post1() {
           <span className="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">Mortgage</span>
           <h1 className="text-3xl sm:text-4xl font-display font-bold text-slate-900 mb-4 leading-tight">{TITLE}</h1>
           <div className="flex items-center gap-4 text-sm text-slate-500">
-            <span>April 15, 2025</span>
+            <span>April 15, 2025 · Updated December 2026</span>
             <span>·</span>
             <span>6 min read</span>
           </div>
@@ -184,10 +185,11 @@ export default function Post1() {
               </thead>
               <tbody className="divide-y divide-slate-100">
                 {[
-                  ['5.0%', '$466,000', '$582,000'],
                   ['6.0%', '$417,000', '$521,000'],
-                  ['6.9%', '$379,000', '$474,000'],
-                  ['7.5%', '$357,000', '$446,000'],
+                  ['6.5%', '$396,000', '$494,000'],
+                  ['7.0%', '$376,000', '$470,000'],
+                  ['7.2%', '$368,000', '$460,000'],
+                  ['7.5%', '$358,000', '$447,000'],
                   ['8.0%', '$341,000', '$426,000'],
                 ].map(([rate, loan, price], i) => (
                   <tr key={i} className="hover:bg-slate-50">
@@ -200,7 +202,7 @@ export default function Post1() {
             </table>
           </div>
           <p>
-            A 1% difference in rate changes your maximum home price by roughly $45,000-$50,000. This is why improving your credit score before applying — and shopping multiple lenders — can make a significant difference in what you can afford.
+            As of early December 2026, Freddie Mac's weekly survey put the average 30-year fixed rate at about 7.2%. Rates change weekly, so check a current quote before relying on any table. A 1% difference in rate changes your maximum home price by roughly $45,000-$55,000 at these levels. This is why improving your credit score before applying — and shopping multiple lenders — can make a significant difference in what you can afford.
           </p>
 
           <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">How Much Should You Actually Spend?</h2>

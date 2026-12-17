@@ -14,11 +14,11 @@ const FAQS = [
   },
   {
     question: 'How much does a balance transfer actually save?',
-    answer: "A balance transfer to a 0% APR promotional card can save hundreds to thousands depending on your balance and rate. On a $6,000 balance at 22% APR, a 0% promo for 18 months saves approximately $1,980 in interest, minus the transfer fee (typically 3% = $180). Net savings: $1,800. The key is paying off the balance before the promotional period ends.",
+    answer: "A balance transfer to a 0% APR promotional card can save hundreds to thousands depending on your balance and rate. On a $6,000 balance at 22% APR, a 0% promo for 18 months saves approximately $1,980 in interest, minus the transfer fee (typically 3-5%, so $180-$300). Net savings: roughly $1,700-$1,800. The key is paying off the balance before the promotional period ends.",
   },
   {
     question: 'Should I use my savings to pay off credit card debt?',
-    answer: "If your credit card APR (often 20-30%) is higher than what you earn on savings (typically 4-5%), paying off the card with savings is mathematically advantageous. However, always keep a minimum $1,000-$2,000 emergency fund before aggressively paying down debt — otherwise an unexpected expense goes right back on the card.",
+    answer: "If your credit card APR (often 20-30%) is higher than what you earn on savings (typically far lower), paying off the card with savings is mathematically advantageous. However, always keep a minimum $1,000-$2,000 emergency fund before aggressively paying down debt — otherwise an unexpected expense goes right back on the card.",
   },
 ];
 
@@ -41,6 +41,7 @@ export default function Post3() {
           "url": `${SITE_URL}/blog/${SLUG}`,
           "publisher": { "@type": "Organization", "name": "LifeCalc", "url": SITE_URL },
           "datePublished": "2025-04-29",
+    "dateModified": "2026-12-17",
         })}} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFAQSchema(FAQS)) }} />
       </Head>
@@ -58,7 +59,7 @@ export default function Post3() {
           <span className="inline-block bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">Credit Cards</span>
           <h1 className="text-3xl sm:text-4xl font-display font-bold text-slate-900 mb-4 leading-tight">{TITLE}</h1>
           <div className="flex items-center gap-4 text-sm text-slate-500">
-            <span>April 29, 2025</span><span>·</span><span>8 min read</span>
+            <span>April 29, 2025 · Updated December 2026</span><span>·</span><span>8 min read</span>
           </div>
         </div>
 
@@ -72,7 +73,7 @@ export default function Post3() {
 
         <article className="space-y-6 text-slate-700 leading-relaxed">
           <p className="text-lg font-medium text-slate-800">
-            The average American household carries $6,000+ in credit card debt at interest rates of 20-30%. At minimum payments, that debt can last 20+ years and cost more in interest than the original purchases. Here's how to eliminate it fast.
+            The average credit card interest rate was about 21% in 2026 according to Federal Reserve data, and rates on new card offers have averaged closer to 24%. At minimum payments, that debt can last 20+ years and cost more in interest than the original purchases. Here's how to eliminate it fast.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 my-4">
@@ -134,7 +135,7 @@ export default function Post3() {
                 <div>
                   <p className="text-sm text-slate-600 mb-3">Transfer high-rate balances to a card offering 0% promotional APR (typically 12-21 months). Every payment goes entirely toward principal — no interest charges during the promo period.</p>
                   <div className="bg-green-50 rounded-lg p-3 text-sm">
-                    <p className="font-semibold text-green-800 mb-1">Cards that have offered long 0% transfer periods (confirm current terms):</p>
+                    <p className="font-semibold text-green-800 mb-1">Examples of current 0% balance transfer offers (as of December 2026 — terms change, so confirm before applying):</p>
                     <ul className="text-green-700 space-y-1">
                       <li>• Wells Fargo Reflect: 0% for up to 21 months</li>
                       <li>• Citi Diamond Preferred: 0% for 21 months</li>

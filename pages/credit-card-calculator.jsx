@@ -93,7 +93,7 @@ export default function CreditCardCalculatorPage() {
               Enter your current credit card balance and APR, then set your monthly payment. The calculator instantly shows you how many months until the balance is zero, how much total interest you'll pay, and the total amount paid back to the card issuer.
             </p>
             <p className="text-slate-600 leading-relaxed mb-4">
-              The <strong>vs. Minimum tab</strong> is the most eye-opening feature — it compares your chosen payment against paying only the minimum. For most balances, the difference in total interest and payoff time is shocking. A $5,000 balance at 22% APR paid at minimum takes over 20 years and costs $6,000+ in interest. Paying $300/month eliminates it in 20 months for under $1,000 in interest.
+              The <strong>vs. Minimum tab</strong> is the most eye-opening feature — it compares your chosen payment against paying only the minimum. For most balances, the difference in total interest and payoff time is shocking. Paying only the minimum on a $5,000 balance at 22% APR can take decades and cost more in interest than the original balance. Paying $300/month clears it in about 21 months for roughly $1,000 in interest.
             </p>
             <p className="text-slate-600 leading-relaxed">
               The <strong>Comparison tab</strong> shows a table and chart of different payment amounts side by side, making it easy to see exactly how much each extra dollar saves. Use the <strong>Quick Select buttons</strong> to instantly model minimum, 2× minimum, and 3× minimum payment scenarios.
