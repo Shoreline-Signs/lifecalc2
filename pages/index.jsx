@@ -11,6 +11,7 @@ const COLOR_MAP = {
   green:  { bg: 'bg-green-50',  border: 'border-green-200',  icon: 'bg-green-100 text-green-600',  btn: 'bg-green-600 hover:bg-green-700' },
   red:    { bg: 'bg-red-50',    border: 'border-red-200',    icon: 'bg-red-100 text-red-600',      btn: 'bg-red-600 hover:bg-red-700' },
   orange: { bg: 'bg-orange-50', border: 'border-orange-200', icon: 'bg-orange-100 text-orange-600', btn: 'bg-orange-600 hover:bg-orange-700' },
+  amber:  { bg: 'bg-amber-50',  border: 'border-amber-200',  icon: 'bg-amber-100 text-amber-600',  btn: 'bg-amber-600 hover:bg-amber-700' },
   teal:   { bg: 'bg-teal-50',   border: 'border-teal-200',   icon: 'bg-teal-100 text-teal-600',   btn: 'bg-teal-600 hover:bg-teal-700' },
 };
 

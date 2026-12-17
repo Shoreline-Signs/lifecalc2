@@ -24,7 +24,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-1">
             {CALCULATORS.map(link => {
               const isActive = router.pathname === link.href;
               return (
@@ -60,7 +60,7 @@ export default function Navbar() {
               </svg>
               Share
             </button>
-            <button className="lg:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors" onClick={() => setMenuOpen(!menuOpen)}>
+            <button className="xl:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors" onClick={() => setMenuOpen(!menuOpen)}>
               <svg className="w-5 h-5 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 {menuOpen ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /> : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />}
               </svg>
@@ -70,7 +70,7 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {menuOpen && (
-          <div className="lg:hidden py-3 border-t border-slate-100 animate-slide-up">
+          <div className="xl:hidden py-3 border-t border-slate-100 animate-slide-up">
             {CALCULATORS.map(link => {
               const isActive = router.pathname === link.href;
               return (
