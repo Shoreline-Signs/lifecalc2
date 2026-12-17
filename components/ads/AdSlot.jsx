@@ -12,11 +12,11 @@ import { useEffect, useRef, useState } from 'react';
  */
 
 const AD_CONFIGS = {
-  leaderboard: { width: '100%', height: '90px', slot: '1234567890', format: 'auto' },
+  leaderboard: { width: '100%', height: '90px', slot: '1234567890', format: 'horizontal' },
   rectangle: { width: '300px', height: '250px', slot: '0987654321', format: 'rectangle' },
   sidebar: { width: '160px', height: '600px', slot: '1122334455', format: 'vertical' },
-  inline: { width: '100%', height: '90px', slot: '5544332211', format: 'auto' },
-  footer: { width: '100%', height: '90px', slot: '9988776655', format: 'auto' },
+  inline: { width: '100%', height: '90px', slot: '5544332211', format: 'horizontal' },
+  footer: { width: '100%', height: '90px', slot: '9988776655', format: 'horizontal' },
 };
 
 export default function AdSlot({ type = 'rectangle', className = '', label = true }) {
@@ -52,7 +52,7 @@ export default function AdSlot({ type = 'rectangle', className = '', label = tru
   }, [loaded]);
 
   return (
-    <div ref={ref} className={`ad-container ${className}`} style={{ minWidth: config.width, minHeight: config.height }}>
+    <div ref={ref} className={`ad-container ${className}`} style={{ minWidth: config.width, minHeight: config.height, maxHeight: config.format === 'horizontal' ? '120px' : undefined, overflow: config.format === 'horizontal' ? 'hidden' : undefined }}>
       {label && (
         <p className="text-center text-xs text-slate-400 mb-1 no-print">Advertisement</p>
       )}
@@ -68,7 +68,7 @@ export default function AdSlot({ type = 'rectangle', className = '', label = tru
             data-ad-client="ca-pub-3628048404116197"  // ← Replace with your Publisher ID
             data-ad-slot={config.slot}                   // ← Replace with your Ad Slot ID
             data-ad-format={config.format}
-            data-full-width-responsive="true"
+            data-full-width-responsive={config.format === 'horizontal' ? 'false' : 'true'}
           />
         ) : (
           <div

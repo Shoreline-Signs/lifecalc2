@@ -75,10 +75,6 @@ export default function CreditCardCalculatorPage() {
           </div>
         </div>
 
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         <CreditCardCalculator />
 
         <div className="flex justify-center my-10">

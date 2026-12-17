@@ -74,10 +74,6 @@ export default function RenovationCalculatorPage() {
           </div>
         </div>
 
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         <RenovationCalculator />
 
         <div className="flex justify-center my-10">

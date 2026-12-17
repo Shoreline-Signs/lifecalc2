@@ -24,20 +24,20 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden xl:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-0.5">
             {CALCULATORS.map(link => {
               const isActive = router.pathname === link.href;
               return (
                 <Link key={link.href} href={link.href}
-                  className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'}`}>
-                  <span>{link.icon}</span>
+                  className={`flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all duration-150 ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'}`}>
+                  <span className="hidden 2xl:inline">{link.icon}</span>
                   <span>{link.shortTitle}</span>
                 </Link>
               );
             })}
             <Link href="/blog"
-              className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${router.pathname.startsWith('/blog') ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'}`}>
-              <span>📝</span><span>Blog</span>
+              className={`flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all duration-150 ${router.pathname.startsWith('/blog') ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'}`}>
+              <span className="hidden 2xl:inline">📝</span><span>Blog</span>
             </Link>
           </nav>
 

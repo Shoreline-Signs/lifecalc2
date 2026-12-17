@@ -49,8 +49,6 @@ export default function BuyVsInvestPage() {
           <div className="shrink-0"><ShareBar title={PAGE_TITLE} url={PAGE_URL} /></div>
         </div>
 
-        <div className="flex justify-center mb-8"><AdSlot type="leaderboard" /></div>
-
         <BuyVsInvestCalculator />
 
         <div className="flex justify-center my-10"><AdSlot type="rectangle" /></div>

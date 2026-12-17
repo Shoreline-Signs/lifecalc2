@@ -52,10 +52,6 @@ export default function RentVsBuyPage() {
           </div>
         </div>
 
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         <RentVsBuyCalculator />
 
         <div className="flex justify-center my-10">

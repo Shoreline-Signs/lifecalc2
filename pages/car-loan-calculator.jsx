@@ -75,10 +75,6 @@ export default function CarLoanCalculatorPage() {
           </div>
         </div>
 
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         <CarLoanCalculator />
 
         <div className="flex justify-center my-10">

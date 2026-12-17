@@ -75,11 +75,6 @@ export default function LOCCalculatorPage() {
           </div>
         </div>
 
-        {/* Top Ad */}
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         {/* Calculator */}
         <LOCCalculator />
 

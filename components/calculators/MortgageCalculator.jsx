@@ -9,7 +9,7 @@ import AdSlot from '../ads/AdSlot';
 const DEFAULTS = {
   homePrice: 450000,
   downPayment: 90000,
-  interestRate: 6.8,
+  interestRate: 6.9,
   termYears: 30,
   annualTax: 5400,
   annualInsurance: 1800,

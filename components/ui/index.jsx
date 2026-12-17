@@ -4,6 +4,31 @@ import { formatCurrency } from '../../lib/calculations';
 
 /* ── InputField ── */
 export function InputField({ label, name, value, onChange, prefix, suffix, type = 'number', min, max, step, placeholder, error, helper }) {
+  const money = prefix === '$' && type === 'number';
+  const fmt = (v) => {
+    if (v === '' || v === null || v === undefined) return '';
+    const str = String(v);
+    const [int, dec] = str.split('.');
+    const withCommas = int.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return dec !== undefined ? `${withCommas}.${dec}` : withCommas;
+  };
+  const handleMoney = (e) => {
+    const el = e.target;
+    const digitsBeforeCaret = el.value.slice(0, el.selectionStart).replace(/[^0-9.]/g, '').length;
+    const raw = el.value.replace(/[^0-9.]/g, '');
+    onChange({ target: { name, value: raw } });
+    requestAnimationFrame(() => {
+      try {
+        const formatted = fmt(raw);
+        let pos = 0, seen = 0;
+        while (pos < formatted.length && seen < digitsBeforeCaret) {
+          if (/[0-9.]/.test(formatted[pos])) seen++;
+          pos++;
+        }
+        el.setSelectionRange(pos, pos);
+      } catch (err) {}
+    });
+  };
   return (
     <div className="mb-4">
       <label htmlFor={name} className="block text-sm font-semibold text-slate-700 mb-1.5">
@@ -14,12 +39,13 @@ export function InputField({ label, name, value, onChange, prefix, suffix, type 
         <input
           id={name}
           name={name}
-          type={type}
-          value={value}
-          onChange={onChange}
-          min={min}
-          max={max}
-          step={step}
+          type={money ? 'text' : type}
+          inputMode={money ? 'decimal' : undefined}
+          value={money ? fmt(value) : value}
+          onChange={money ? handleMoney : onChange}
+          min={money ? undefined : min}
+          max={money ? undefined : max}
+          step={money ? undefined : step}
           placeholder={placeholder}
           className={`input-field ${prefix ? 'pl-7' : ''} ${suffix ? 'pr-12' : ''} ${error ? 'border-red-400 focus:ring-red-400' : ''}`}
           aria-describedby={helper ? `${name}-helper` : undefined}

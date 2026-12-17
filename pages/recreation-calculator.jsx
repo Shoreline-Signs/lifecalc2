@@ -74,10 +74,6 @@ export default function RecreationCalculatorPage() {
           </div>
         </div>
 
-        <div className="flex justify-center mb-8">
-          <AdSlot type="leaderboard" />
-        </div>
-
         <RecreationCalculator />
 
         <div className="flex justify-center my-10">
