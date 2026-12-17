@@ -178,7 +178,7 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
           {[
-            { icon: '🏠', title: 'How Much House Can I Afford in 2025?', href: '/blog/how-much-house-can-i-afford', time: '6 min read' },
+            { icon: '🏠', title: 'How Much House Can I Afford in 2026?', href: '/blog/how-much-house-can-i-afford', time: '6 min read' },
             { icon: '🚗', title: 'New vs. Used Car: Which Actually Saves More?', href: '/blog/new-vs-used-car-true-cost', time: '7 min read' },
             { icon: '💳', title: '7 Proven Strategies to Pay Off Credit Card Debt', href: '/blog/pay-off-credit-card-debt-fast', time: '8 min read' },
           ].map((post, i) => (

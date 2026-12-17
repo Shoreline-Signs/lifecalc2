@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { SITE_URL, buildFAQSchema } from '../../lib/seo';
 
 const SLUG = 'home-renovation-roi';
-const TITLE = 'Which Home Renovations Have the Best ROI in 2025?';
-const DESC = 'Not all renovations add value to your home. Here are the projects with the highest return on investment in 2025 — and which expensive upgrades to avoid.';
+const TITLE = 'Which Home Renovations Have the Best ROI in 2026?';
+const DESC = 'Not all renovations add value to your home. Here are the projects with the highest return on investment in 2026 — and which expensive upgrades to avoid.';
 
 const FAQS = [
   { question: 'Which home renovation has the highest ROI?', answer: 'Garage door replacement consistently ranks #1 in ROI, often returning 90-100% of its cost. Minor kitchen remodels (updating surfaces without changing layout) return 75-85%. Manufactured stone veneer on the exterior returns 90%+. These high-ROI projects improve curb appeal at relatively low cost.' },
@@ -62,7 +62,7 @@ export default function BlogPost4() {
         </div>
         <article className="space-y-6 text-slate-700 leading-relaxed">
           <p className="text-lg font-medium text-slate-800">Before spending $50,000 on a kitchen remodel, it's worth knowing that you'll likely only recoup 56-79% of that cost when you sell. Here's the data on what actually adds value.</p>
-          <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">2025 ROI by Project — Complete Ranking</h2>
+          <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">ROI by Project — Complete Ranking</h2>
           <p>Based on Remodeling Magazine's annual Cost vs. Value report, here's how common projects rank:</p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">

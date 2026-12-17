@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { SITE_URL, buildFAQSchema } from '../../lib/seo';
 
 const SLUG = 'true-cost-of-owning-a-boat';
-const TITLE = 'The True Cost of Owning a Boat in 2025 (It\'s More Than You Think)';
+const TITLE = 'The True Cost of Owning a Boat in 2026 (It\'s More Than You Think)';
 const DESC = 'Insurance, storage, maintenance, fuel, winterization — the real annual cost of boat ownership that dealers never tell you. Calculate whether you can actually afford a boat.';
 
 const FAQS = [

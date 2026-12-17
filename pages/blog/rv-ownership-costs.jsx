@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { SITE_URL, buildFAQSchema } from '../../lib/seo';
 
 const SLUG = 'rv-ownership-costs';
-const TITLE = 'RV Ownership Costs: What You\'ll Really Pay in 2025';
+const TITLE = 'RV Ownership Costs: What You\'ll Really Pay in 2026';
 const DESC = 'Class A, B, and C motorhomes, travel trailers, fifth wheels — a complete breakdown of the real annual costs of RV ownership including loans, insurance, campsite fees, fuel, and maintenance.';
 
 const FAQS = [

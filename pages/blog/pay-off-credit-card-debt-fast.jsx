@@ -134,7 +134,7 @@ export default function Post3() {
                 <div>
                   <p className="text-sm text-slate-600 mb-3">Transfer high-rate balances to a card offering 0% promotional APR (typically 12-21 months). Every payment goes entirely toward principal — no interest charges during the promo period.</p>
                   <div className="bg-green-50 rounded-lg p-3 text-sm">
-                    <p className="font-semibold text-green-800 mb-1">Best 0% Transfer Cards (2025):</p>
+                    <p className="font-semibold text-green-800 mb-1">Cards that have offered long 0% transfer periods (confirm current terms):</p>
                     <ul className="text-green-700 space-y-1">
                       <li>• Wells Fargo Reflect: 0% for up to 21 months</li>
                       <li>• Citi Diamond Preferred: 0% for 21 months</li>

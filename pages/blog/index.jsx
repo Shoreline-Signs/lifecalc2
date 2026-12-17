@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL } from '../../lib/seo';
 const POSTS = [
   {
     slug: 'how-much-house-can-i-afford',
-    title: 'How Much House Can I Afford in 2025?',
+    title: 'How Much House Can I Afford in 2026?',
     excerpt: 'The 28/36 rule, debt-to-income ratios, and exactly how to calculate what home price fits your budget before you start shopping.',
     date: 'April 15, 2025',
     readTime: '6 min read',
@@ -33,7 +33,7 @@ const POSTS = [
   },
   {
     slug: 'home-renovation-roi',
-    title: 'Which Home Renovations Have the Best ROI in 2025?',
+    title: 'Which Home Renovations Have the Best ROI in 2026?',
     excerpt: 'Not all renovations are created equal. Here are the projects that add the most value to your home and which ones to avoid.',
     date: 'May 6, 2025',
     readTime: '6 min read',
@@ -42,12 +42,30 @@ const POSTS = [
   },
   {
     slug: 'true-cost-of-owning-a-boat',
-    title: 'The True Cost of Owning a Boat (It\'s More Than You Think)',
+    title: 'The True Cost of Owning a Boat in 2026 (It\'s More Than You Think)',
     excerpt: 'Insurance, storage, maintenance, fuel — the real annual cost of boat ownership that dealers never tell you about.',
     date: 'May 13, 2025',
     readTime: '7 min read',
     category: 'Recreation',
     icon: '⛵',
+  },
+  {
+    slug: 'how-to-improve-credit-score',
+    title: 'How to Improve Your Credit Score: A Practical Guide',
+    excerpt: 'The factors that actually move your score, and the steps that make the biggest difference first.',
+    date: 'May 20, 2025',
+    readTime: '7 min read',
+    category: 'Credit Cards',
+    icon: '📈',
+  },
+  {
+    slug: 'rv-ownership-costs',
+    title: 'RV Ownership Costs: What You\'ll Really Pay in 2026',
+    excerpt: 'Depreciation, insurance, storage, fuel and repairs: the full yearly cost of owning an RV.',
+    date: 'May 27, 2025',
+    readTime: '8 min read',
+    category: 'Recreation',
+    icon: '🚐',
   },
 ];
 

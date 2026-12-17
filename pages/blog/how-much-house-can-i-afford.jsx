@@ -5,7 +5,7 @@ import { SITE_URL } from '../../lib/seo';
 import { buildFAQSchema } from '../../lib/seo';
 
 const SLUG = 'how-much-house-can-i-afford';
-const TITLE = 'How Much House Can I Afford in 2025?';
+const TITLE = 'How Much House Can I Afford in 2026?';
 const DESC = 'Use the 28/36 rule, debt-to-income ratios, and our step-by-step guide to calculate exactly how much home you can afford before you start shopping.';
 
 const FAQS = [
