@@ -65,7 +65,7 @@ export default function BlogPost4() {
           <Link href="/renovation-calculator" className="btn-primary text-sm whitespace-nowrap" style={{background:'#ea580c'}}>Try Calculator →</Link>
         </div>
         <article className="space-y-6 text-slate-700 leading-relaxed">
-          <p className="text-lg font-medium text-slate-800">Before spending $50,000 on a kitchen remodel, it's worth knowing that you'll likely recoup only about half of what a major midrange kitchen remodel costs when you sell. Here's the data on what actually adds value.</p>
+          <p className="text-lg font-medium text-slate-800">Before spending tens of thousands on a major kitchen remodel, it's worth knowing that you'll likely recoup only about half of it when you sell. Here's the data on what actually adds value.</p>
           <h2 className="text-2xl font-display font-bold text-slate-900 mt-8 mb-3">ROI by Project — Complete Ranking</h2>
           <p>Based on the 2025 Cost vs. Value report from Zonda Media (published with Remodeling magazine), the most recent edition available as of December 2026, here's how common projects rank. Cost recouped above 100% means the report's estimated resale value was higher than the job cost.</p>
           <div className="overflow-x-auto">
