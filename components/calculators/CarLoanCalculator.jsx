@@ -42,6 +42,8 @@ export default function CarLoanCalculator() {
   const [inputs, setInputs, clearInputs] = useLocalStorage('car-inputs', DEFAULTS);
   const [results, setResults] = useState(null);
   const [errors, setErrors] = useState({});
+  const [ride, setRide] = useLocalStorage('car-rideshare', { ridesPerWeek: 10, avgFare: 20, monthlyParking: 0 });
+  const handleRide = (field) => (e) => setRide(prev => ({ ...prev, [field]: e.target.value }));
 
   const calculate = useCallback(() => {
     const errs = {};
@@ -358,6 +360,38 @@ export default function CarLoanCalculator() {
                   </div>
                 )}
               </div>
+
+
+              {/* Own vs. rideshare */}
+              {(() => {
+                const termYears = Number(inputs.termMonths) / 12;
+                const parking = Number(ride.monthlyParking) || 0;
+                const ownMonthly = (results.netCost / Number(inputs.termMonths)) + parking;
+                const fare = Number(ride.avgFare) || 0;
+                const ridesWk = Number(ride.ridesPerWeek) || 0;
+                const rideMonthly = (ridesWk * fare * 52) / 12;
+                const ownWins = ownMonthly < rideMonthly;
+                return (
+                  <div className="calc-card">
+                    <h3 className="text-base font-semibold text-slate-900 mb-1">🚕 Own vs. Rideshare</h3>
+                    <p className="text-xs text-slate-500 mb-4">Compare the real monthly cost of owning this vehicle (after resale value) with taking rideshare instead.</p>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      <InputField label="Rides per week" name="ridesPerWeek" value={ride.ridesPerWeek} onChange={handleRide('ridesPerWeek')} min={0} step={1} helper="One-way trips" />
+                      <InputField label="Average fare (with tip)" name="avgFare" value={ride.avgFare} onChange={handleRide('avgFare')} prefix="$" min={0} helper="Varies a lot by city" />
+                      <InputField label="Parking per month" name="monthlyParking" value={ride.monthlyParking} onChange={handleRide('monthlyParking')} prefix="$" min={0} helper="If you'd own the car" />
+                    </div>
+                    <BreakdownRow label={`Owning (net cost over ${Math.round(termYears * 10) / 10} yrs, per month)`} value={formatCurrency(ownMonthly)} />
+                    <BreakdownRow label="Rideshare (per month)" value={formatCurrency(rideMonthly)} />
+                    <BreakdownRow label={ownWins ? 'Owning saves about' : 'Rideshare saves about'} value={`${formatCurrency(Math.abs(rideMonthly - ownMonthly))} / month`} bold highlight />
+                    {fare > 0 && (
+                      <div className="mt-4 p-3 bg-blue-50 border border-blue-200 rounded-xl text-xs text-blue-700">
+                        💡 Break-even: at this fare, owning costs less once you take more than about {Math.ceil(ownMonthly / ((fare * 52) / 12) / 1)} rides per week.
+                      </div>
+                    )}
+                    <p className="text-xs text-slate-400 mt-3">Owning cost includes down payment, loan payments, insurance, maintenance and fuel, minus estimated resale value. Rideshare ignores surge pricing and availability, and a rental or transit pass may beat both for occasional trips.</p>
+                  </div>
+                );
+              })()}
 
               {/* Term comparison */}
               <div className="calc-card">
